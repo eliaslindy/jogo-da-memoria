@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Jogo da Memória Marvel</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <section class="memory-game">
+
+    <!-- THOR -->
+    <div class="memory-card" data-framework="thor">
+      <img class="front-face" src="img/thor.png" alt="Thor">
+      <img class="back-face" src="img/back.png" alt="Verso">
+    </div>
+    <div class="memory-card" data-framework="thor">
+      <img class="front-face" src="img/thor.png" alt="Thor">
+      <img class="back-face" src="img/back.png" alt="Verso">
+    </div>
+
+    <!-- HOMEM DE FERRO -->
+    <div class="memory-card" data-framework="homem-de-ferro">
+      <img class="front-face" src="img/homem-de-ferro.png" alt="Homem de Ferro">
+      <img class="back-face" src="img/back.png" alt="Verso">
+    </div>
+    <div class="memory-card" data-framework="homem-de-ferro">
+      <img class="front-face" src="img/homem-de-ferro.png" alt="Homem de Ferro">
+      <img class="back-face" src="img/back.png" alt="Verso">
+    </div>
+
+    <!-- MAGNETO -->
+    <div class="memory-card" data-framework="magneto">
+      <img class="front-face" src="img/magneto.png" alt="Magneto">
+      <img class="back-face" src="img/back.png" alt="Verso">
+    </div>
+    <div class="memory-card" data-framework="magneto">
+      <img class="front-face" src="img/magneto.png" alt="Magneto">
+      <img class="back-face" src="img/back.png" alt="Verso">
+    </div>
+
+    <!-- VESPA -->
+    <div class="memory-card" data-framework="vespa">
+      <img class="front-face" src="img/vespa.png" alt="Vespa">
+      <img class="back-face" src="img/back.png" alt="Verso">
+    </div>
+    <div class="memory-card" data-framework="vespa">
+      <img class="front-face" src="img/vespa.png" alt="Vespa">
+      <img class="back-face" src="img/back.png" alt="Verso">
+    </div>
+
+    <!-- HULK -->
+    <div class="memory-card" data-framework="hulk">
+      <img class="front-face" src="img/hulk.png" alt="Hulk">
+      <img class="back-face" src="img/back.png" alt="Verso">
+    </div>
+    <div class="memory-card" data-framework="hulk">
+      <img class="front-face" src="img/hulk.png" alt="Hulk">
+      <img class="back-face" src="img/back.png" alt="Verso">
+    </div>
+
+    <!-- WOLVERINE -->
+    <div class="memory-card" data-framework="wolverine">
+      <img class="front-face" src="img/wolverine.png" alt="Wolverine">
+      <img class="back-face" src="img/back.png" alt="Verso">
+    </div>
+    <div class="memory-card" data-framework="wolverine">
+      <img class="front-face" src="img/wolverine.png" alt="Wolverine">
+      <img class="back-face" src="img/back.png" alt="Verso">
+    </div>
+
+  </section>
+
+  <!-- POPUP DE VITÓRIA -->
+  <div id="win-popup" class="hidden">
+    <div class="popup-box">
+      <h1>🎉 Você Venceu! 🎉</h1>
+      <button id="restart-btn">Jogar Novamente</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
